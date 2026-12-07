@@ -1,4 +1,4 @@
-Hi, I'm Sheil, an engineer at Glia Intelligence.
+Hey! I'm Sheil, an engineer at Glia Intelligence.
 
 My interests are alignment, RL environments, agents, and model behavior.
 
